@@ -224,10 +224,10 @@ const RecordFilter = ({ selectedFilters, setSelectedFilters }: Props) => {
                         onChange={(e) => setIncludeGptAnalysis(e.target.checked)}
                         className='peer sr-only'
                       />
-                      <div className='border-input bg-background group-hover:border-chart-2/50 peer-checked:border-chart-2 peer-checked:bg-chart-2 flex size-5 items-center justify-center rounded-md border text-white shadow-sm transition-all'>
+                      <div className='border-input bg-background group-hover:border-chart-2/50 peer-checked:border-chart-2 peer-checked:bg-chart-2 flex size-5 items-center justify-center rounded-md border text-white shadow-sm transition-all peer-checked:[&>svg]:opacity-100'>
                         <HugeiconsIcon
                           icon={Tick01Icon}
-                          className='size-3.5 transition-opacity peer-checked:opacity-100'
+                          className='size-3.5 opacity-0 transition-opacity'
                           strokeWidth={3}
                         />
                       </div>
