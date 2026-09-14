@@ -138,4 +138,4 @@ Contributions are highly appreciated! We welcome suggestions, bug reports, and p
 5. **Push to the branch** on your fork (`git push origin feature/my-awesome-feature`).
 6. **Open a Pull Request** against the main branch of this repository.
 
-Please make sure to read our contribution docs (if available) for more detailed information before contributing.
+Please make sure to read our [contribution docs](./CONTRIBUTING.md) for more detailed information before contributing.
