@@ -98,20 +98,6 @@ const Header = ({ isDashboardPage }: Props) => {
                 Profile
               </Link>
             </li>
-            <li>
-              <a
-                href={siteConfig.githubRepo}
-                target='_blank'
-                rel='noreferrer'
-                onClick={closeMenu}
-                className={cn(
-                  'hover:text-foreground inline-flex min-h-10 items-center gap-2 rounded-md px-3 py-2 text-nowrap transition ease-out max-sm:px-2'
-                )}
-              >
-                <HugeiconsIcon icon={StarIcon} />
-                Star us
-              </a>
-            </li>
           </ul>
         </nav>
 
