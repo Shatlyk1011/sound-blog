@@ -36,7 +36,6 @@ export const siteConfig = {
     'voice note transcription for writers',
   ],
   links: {
-    pricing: '/pricing',
     privacy: '/privacy',
     signIn: '/sign-in',
     signUp: '/sign-up',

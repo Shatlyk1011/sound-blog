@@ -23,11 +23,6 @@ import {
 import ThemeToggle from '@/components/ui/theme-toggle'
 import { LogoIcon } from '../icons/Logo'
 
-const { pricing, profile } = {
-  pricing: '/pricing',
-  profile: '/profile',
-}
-
 interface Props {
   isDashboardPage?: boolean
 }
@@ -78,18 +73,7 @@ const Header = ({ isDashboardPage }: Props) => {
           <ul className='-tracking-one max-md:bg-muted flex items-center text-sm font-medium max-md:w-full max-md:flex-col max-md:gap-3 max-md:pt-40 max-md:text-base'>
             <li>
               <Link
-                href={pricing}
-                onClick={closeMenu}
-                className={cn(
-                  'hover:text-foreground min-h-10 rounded-md px-3 py-2 text-nowrap transition ease-out max-sm:px-2'
-                )}
-              >
-                Pricing
-              </Link>
-            </li>
-            <li>
-              <Link
-                href={profile}
+                href='/profile'
                 onClick={closeMenu}
                 className={cn(
                   'hover:text-foreground min-h-10 rounded-md px-3 py-2 text-nowrap transition ease-out max-sm:px-2'

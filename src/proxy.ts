@@ -2,6 +2,17 @@ import { type NextRequest } from 'next/server'
 import { updateSession } from '@/lib/supabase-middleware'
 
 export async function proxy(request: NextRequest) {
+  const { pathname } = request.nextUrl
+
+  if (pathname === '/pricing' || pathname === '/pricing/success') {
+    return new Response('Pricing is no longer available.', { status: 410 })
+  }
+
+  // Keep old checkout requests from reaching Payload's catch-all API route.
+  if (pathname === '/api/stripe/create-checkout') {
+    return Response.json({ error: 'Checkout is no longer available.' }, { status: 410 })
+  }
+
   return await updateSession(request)
 }
 

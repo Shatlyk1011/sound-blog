@@ -16,7 +16,7 @@ Sound Blog turns voice recordings or uploaded audio files into structured blog p
 - 📝 Markdown editor for updating generated articles.
 - 🔍 Raw transcript and original audio playback view.
 - 🔊 Text-to-speech generation for blog content.
-- 💳 Credit tracking and paid plan checkout.
+- 💳 Credit tracking and usage history.
 - 🌙 Dark / light mode with system preference support.
 - 📊 Product analytics via PostHog.
 
@@ -33,7 +33,6 @@ Sound Blog turns voice recordings or uploaded audio files into structured blog p
 | **CMS / Data**        | Payload CMS 3, MongoDB adapter                       |
 | **Auth**              | Supabase Auth (`@supabase/ssr`)                      |
 | **Storage**           | Cloudflare R2 via AWS S3 SDK                         |
-| **Payments**          | Stripe Embedded Checkout                             |
 | **Data Fetching**     | TanStack Query v5, Axios                             |
 | **Audio**             | Wavesurfer.js                                        |
 | **Audio Processing**  | FFmpeg WASM (`@ffmpeg/ffmpeg`) — in-browser encoding |
@@ -46,7 +45,6 @@ Sound Blog turns voice recordings or uploaded audio files into structured blog p
 
 - `/` — public landing page
 - `/demo` — interactive product demo
-- `/pricing` — subscription plans
 - `/sign-in`, `/sign-up` — authentication pages
 - `/dashboard` — authenticated recording dashboard
 - `/profile` — user plan, credits, and invoices
@@ -61,7 +59,7 @@ src/app/(payload)        Payload CMS config, admin, collections, and API bridge
 src/app/api              App-specific API routes
 src/components           Shared UI and feature components
 src/hooks                Client hooks for auth, TTS, and recording
-src/lib                  Supabase, Stripe, utilities, constants
+src/lib                  Supabase, utilities, constants
 src/services             TanStack Query service hooks
 src/proxy.ts             Lightweight fetch proxy layer for server-side data access
 ```
@@ -79,8 +77,7 @@ Required groups:
 - `DATABASE_URI`, `PAYLOAD_SECRET` — Payload CMS.
 - `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` — Supabase auth.
 - `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_ENDPOINT_URL`, `R2_PUBLIC_URL`, `R2_VOICE_RECORD_BUCKET` — Cloudflare R2.
-- `NEXT_PUBLIC_APP_URL` — redirects and Stripe return URLs.
-- Stripe keys and price IDs for checkout.
+- `NEXT_PUBLIC_APP_URL` — authentication redirects.
 
 ## 🚀 Getting Started
 
@@ -112,7 +109,7 @@ pnpm generate:importmap
 3. 🧠 The audio is processed server-side to generate an accurate transcript and a well-structured blog post.
 4. 📊 The dashboard displays the processing status and the final generated articles.
 5. ✍️ Users can edit markdown content, copy it, view the raw transcript, and generate TTS audio.
-6. 💳 Users can manage their credits, subscription plans, and account settings.
+6. 💳 Users can view their credit balance, usage history, and profile.
 
 ## 📈 Status
 

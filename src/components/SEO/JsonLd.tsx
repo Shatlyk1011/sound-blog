@@ -80,14 +80,6 @@ const jsonLd = [
     availableLanguage: 'en',
     areaServed: siteConfig.targetRegions,
     featureList: appFeatures,
-    offers: {
-      '@type': 'AggregateOffer',
-      lowPrice: '0',
-      highPrice: '30',
-      priceCurrency: 'USD',
-      offerCount: '3',
-      url: `${siteConfig.siteUrl}/pricing`,
-    },
     creator: {
       '@id': `${siteConfig.siteUrl}/#organization`,
     },

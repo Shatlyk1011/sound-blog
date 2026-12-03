@@ -18,7 +18,6 @@ Sound Blog is a web application for creators, founders, writers, marketers, stud
 
 - [Home](https://sound-blog.com/): Product overview and demo.
 - [Demo](https://sound-blog.com/demo): Interactive product demo.
-- [Pricing](https://sound-blog.com/pricing): Free, Hobby, and Pro plans.
 - [Privacy Policy](https://sound-blog.com/privacy): Data privacy information.
 - [Sign In](https://sound-blog.com/sign-in): User authentication.
 - [Sign Up](https://sound-blog.com/sign-up): New account registration.

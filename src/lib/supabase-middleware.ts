@@ -2,7 +2,7 @@ import { createServerClient } from '@supabase/ssr'
 import { NextResponse, type NextRequest } from 'next/server'
 
 // Routes that are publicly accessible (no auth required)
-const PUBLIC_ROUTES = ['/', '/sign-in', '/sign-up', '/pricing', '/demo', '/privacy']
+const PUBLIC_ROUTES = ['/', '/sign-in', '/sign-up', '/demo', '/privacy']
 
 // Public custom app APIs that must stay accessible without a Supabase session.
 const PUBLIC_API_ROUTES = ['/api/auth/callback']
@@ -12,7 +12,6 @@ const PUBLIC_API_ROUTES = ['/api/auth/callback']
 const PROTECTED_API_ROUTES = [
   '/api/blogs-client',
   '/api/delete-voice-record',
-  '/api/stripe/create-checkout',
   '/api/tts',
   '/api/upload-voice-record',
   '/api/user-data',

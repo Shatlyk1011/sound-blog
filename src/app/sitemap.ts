@@ -12,12 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${siteConfig.siteUrl}/pricing`,
-      lastModified,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
       url: `${siteConfig.siteUrl}${siteConfig.links.privacy}`,
       lastModified,
       changeFrequency: 'yearly',

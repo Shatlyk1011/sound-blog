@@ -2,7 +2,7 @@
 
 import { CreditHistory } from '@/payload-types'
 import { useUserCreditsQuery } from '@/services/user-credits'
-import { CreditCardIcon, Crown03Icon } from '@hugeicons/core-free-icons'
+import { CreditCardIcon } from '@hugeicons/core-free-icons'
 import { HugeiconsIcon } from '@hugeicons/react'
 import Link from 'next/link'
 import { cn } from '@/lib/utils'
@@ -82,27 +82,16 @@ export default function ProfilePage() {
           </div>
         </div>
 
-        <div className='mb-5 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center'>
-          <h2 className='-tracking-two flex flex-wrap items-center gap-2 text-lg font-medium sm:text-xl'>
-            <span>Current Plan:</span>{' '}
-            {isLoading ? (
-              <Skeleton className='inline-block h-6 w-20' />
-            ) : (
-              <span className={cn('text-primary -tracking-two font-bold', isProPlan && 'text-chart-2')}>
-                {isProPlan ? 'Pro Plan' : 'Free Plan'}
-              </span>
-            )}
-          </h2>
-
-          {!isProPlan && (
-            <Button asChild className='w-full sm:w-auto'>
-              <Link href='/pricing' prefetch={false}>
-                <HugeiconsIcon icon={Crown03Icon} />
-                Upgrade
-              </Link>
-            </Button>
+        <h2 className='-tracking-two mb-5 flex flex-wrap items-center gap-2 text-lg font-medium sm:text-xl'>
+          <span>Current Plan:</span>{' '}
+          {isLoading ? (
+            <Skeleton className='inline-block h-6 w-20' />
+          ) : (
+            <span className={cn('text-primary -tracking-two font-bold', isProPlan && 'text-chart-2')}>
+              {isProPlan ? 'Pro Plan' : 'Free Plan'}
+            </span>
           )}
-        </div>
+        </h2>
 
         <div className='bg-input/30 rounded-[1.5rem] p-4 sm:rounded-3xl sm:p-6'>
           <div className='mb-3 flex flex-col gap-2 sm:mb-2 sm:flex-row sm:items-center sm:justify-between'>

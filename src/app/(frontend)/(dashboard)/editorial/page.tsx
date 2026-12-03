@@ -89,21 +89,17 @@ export default function EditorialPage() {
         </div>
 
         <div className='border-border/70 bg-card/80 rounded-[1.5rem] border p-5 shadow-sm sm:rounded-[1.75rem] sm:p-6'>
-          <div className='border-border/70 bg-background/70 text-muted-foreground mb-4 inline-flex rounded-full border px-3 py-1 text-xs font-semibold'>
-            Pricing note
-          </div>
-          <h2 className='text-xl font-semibold tracking-tight sm:text-2xl'>Need more generation room?</h2>
+          <h2 className='text-xl font-semibold tracking-tight sm:text-2xl'>Recording credits</h2>
           <p className='text-muted-foreground mt-3 text-sm leading-6'>
-            Credits are tied to audio duration: one credit equals one second of audio. If you plan to turn longer
-            conversations, interviews, or frequent voice notes into posts, visit pricing for more credits/tokens.
+            One credit covers one second of audio. View your balance and credit history in your profile.
           </p>
           <Button
             asChild
             size='sm'
             className='bg-chart-2 hover:bg-chart-2/90 mt-5 w-full rounded-full text-white sm:w-auto'
           >
-            <Link href='/pricing' prefetch={false}>
-              View pricing
+            <Link href='/profile' prefetch={false}>
+              View credits
             </Link>
           </Button>
         </div>

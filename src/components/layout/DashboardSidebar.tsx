@@ -8,7 +8,6 @@ import {
   Home01Icon,
   UserCircleIcon,
   MessageMultiple01Icon,
-  Crown03Icon,
   BookOpenTextIcon,
   Cancel01Icon,
   Menu02Icon,
@@ -332,19 +331,6 @@ const UserInfo = ({ name, currentPlan, credits, isCollapsed }: UserProps) => {
       </div>
 
       <p className='text-sidebar-foreground/55 px-1 text-[0.68rem]'>1 credit equals 1 second of audio.</p>
-
-      {currentPlan === 'free' && (
-        <Button
-          size='sm'
-          asChild
-          className='bg-chart-2 hover:bg-chart-2/90 h-10 w-full rounded-xl text-white shadow-sm'
-        >
-          <Link href='/pricing' prefetch={false}>
-            <HugeiconsIcon icon={Crown03Icon} className='size-4' strokeWidth={2} />
-            Upgrade plan
-          </Link>
-        </Button>
-      )}
     </div>
   )
 }
